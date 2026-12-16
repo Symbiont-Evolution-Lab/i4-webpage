@@ -42,14 +42,17 @@ accordion:
       collapsed: false
     - header: Interactions targeting host sex determination
       body: "*tba*"
-    - header: Cell biology of interactions
-      body: "*tba*"
       
 custom-callout:
   Deadlines:
     title: "2027 Deadlines"
     icon-symbol: "fa-calendar-check"
     color: "#F97F3C"
+  Reg:
+    title: "REGISTRATION NOW OPEN"
+    icon-symbol: "fa-circle-exclamation"
+    color: "#F97F3C"
+    
 filters:
 - custom-callout
 - modal
@@ -69,83 +72,86 @@ We are happy to invite you to the inaugural
 
 </span>
 
-
-
 This conference brings together researchers of any career stage working on intracellular microbes of invertebrates. In this fast developing field, we hope to foster intense scientific exchange in a friendly and inclusive atmosphere. We will hear about recent developments in the field from several keynote speakers and encourage all participants to present on their own novel findings.
 
 We look forward to welcoming you in Crete!
 
 [The organising committee](#modal-hello)
 
-::: {#modal-hello size=lg}
+::: {#modal-hello size="lg"}
 {{< include team.qmd >}}
 :::
 
+<br> [**Join our mailing list!**](https://cryptpad.fr/form/#/2/form/view/EKBM5AA7+h16mlsyO0ScXv2nG1jqfQCXWyz501Sx2sU/embed/)
+
 <br>
-[**Join our mailing list!**](https://cryptpad.fr/form/#/2/form/view/EKBM5AA7+h16mlsyO0ScXv2nG1jqfQCXWyz501Sx2sU/embed/)
+
+::: {style="font-size: 120%;"}
+[**\<\<\<\<\<\<\<\<\<\<   REGISTRATION NOW OPEN!   \>\>\>\>\>\>\>\>\>\>**](https://umfrage.uni-halle.de/517394?lang=en)
+:::
 
 </center>
 
-::: column-margin
+:::: column-margin
 ::: Deadlines
-
-|||
+|              |            |
 |--------------|-----------:|
-| Scholarships | **Jan 15** |
-| Abstracts    | **Jan 31** |
-| Early bird   | **Feb 28** |
-| Regular      | **Mar 31** |
+| Scholarships | **Feb 15** |
+| Abstracts    | **Feb 31** |
+| Early bird   | **Mar 31** |
+| Regular      | **Apr 30** |
+:::
+::::
 
-:::
-:::
- 
 <br>
 
---------------------------
+------------------------------------------------------------------------
 
 <br>
 
 ## Sessions and keynotes
 
-This is a preliminary list of sessions and keynote speakers. More confirmed speakers will be added soon.
+More confirmed speakers may be added soon.
 
 {{< accordion sessions >}}
 
 ## Conference fees
 
-The registration fee covers accommodation at the Orthodox Academy of Crete (OAC)*, all meals (breakfast, lunch, dinner), coffee/tea during the breaks, participation at the welcome reception, and at traditional Cretan night, plus a group excursion. Transport to the airport on the final day of the conference is also covered.
+The registration fee covers accommodation at the Orthodox Academy of Crete (OAC)\*, all meals (breakfast, lunch, dinner), coffee/tea during the breaks, participation at the welcome reception, and at traditional Cretan night, plus a group excursion. Transport to the airport on the final day of the conference is also covered.
 
-During the registration process, participants will have the option to specify someone as their roommate and, wherever possible, these requests will be honored. Single room accommodation will be allocated on a first come first serve basis. Participants with special needs will have priority to single room accommodations. It is also possible to book accommodation outside of the academy*.
+During the registration process, participants will have the option to specify someone as their roommate and, wherever possible, these requests will be honored. Single room accommodation will be allocated on a first come first serve basis. Participants with special needs will have priority to single room accommodations. It is also possible to book accommodation outside of the academy\*.
 
-|                                                     | Early bird | Regular|
-|-----------------------------------------------------|-----------:|-------:| 
-| Conference & single room at OAC + all meals         |     1040 € | 1240 € | 
-| Conference & shared double room at OAC + all meals  |      880 € | 1080 € | 
-| Conference without accommodation at OAC*            |      660 € |  860 € |
-*Please note that if you chose this option, you will be responsible for booking accommodation and breakfast for yourself outside of OAC. All other meals and activities are covered.
+|                                                    | Early bird | Regular |
+|----------------------------------------------------|-----------:|--------:|
+| Conference & single room at OAC + all meals        |     1040 € |  1240 € |
+| Conference & shared double room at OAC + all meals |      880 € |  1080 € |
+| Conference without accommodation at OAC\*          |      660 € |   860 € |
 
+\*Please note that if you chose this option, you will be responsible for booking accommodation and breakfast for yourself outside of OAC. All other meals and activities are covered.
 
 ## Registration and abstract submission
 
-Registration will open soon, please stay tuned!
+Please follow [this link](https://umfrage.uni-halle.de/517394?lang=en) to register for the conference.
+
+Please note that your registration will only be complete after the conference fees have been transferred. The only payment option we can offer is bank transfer. More details on how to transfer the money are provided during the registration process.
 
 ## Stipends for junior researchers
 
-We offer a partial waiver (50%) of registration and accommodation fees for master and PhD students as well as early career postdocs (<= 4 years post PhD) without sufficient funds to cover attendance.
+We offer a partial waiver (50%) of registration and accommodation fees for master and PhD students as well as early career postdocs (\<= 4 years post PhD) without sufficient funds to cover attendance.
 
-Selected candidates are expected to present their work with oral or poster presentations. Applicants from typically underrepresented regions (e.g., the global south) are especially encouraged to apply. 
+Selected candidates are expected to present their work with oral or poster presentations. Applicants from typically underrepresented regions (e.g., the global south) are especially encouraged to apply.
 
-Applications can be made during the abstract submission process and must include: 
+Applications can be made during the abstract submission process and must include:
 
-* Official document from your institution demonstrating your association
-* A short CV
-* A cover letter expressing your interest in the conference and a justification for why you require the financial support
+- Official document from your institution demonstrating your association
+- A short CV
+- A cover letter expressing your interest in the conference and a justification for why you require the financial support
 
-The outcome of the decision process will be communicated in time for registration. 
- 
+The outcome of the decision process will be communicated in time for registration.
+
 ## Important dates and deadlines
 
-|||
+|                                            |                    |
 |--------------------------------------------|-------------------:|
 | Scholarship application deadline           | **15 / 01 / 2027** |
 | Abstract submission deadline               | **31 / 01 / 2027** |
@@ -153,13 +159,11 @@ The outcome of the decision process will be communicated in time for registratio
 | Early bird registration deadline           | **28 / 02 / 2027** |
 | Regular registration deadline              | **31 / 03 / 2027** |
 
-
-## Venue & access 
+## Venue & access
 
 The I4 Conference will take place at the [Orthodox Academy Crete](https://www.oac.gr/en).
 
 ::: {layout="[[1] ,[1,1]]"}
-
 ![](OAC1.jpg){group="gallery"}
 
 ![](OAC2.jpg){group="gallery"}
@@ -171,9 +175,9 @@ The Orthodox Academy of Crete (OAC) is about 39 km from the airport (Chania Inte
 
 From the airport, delegates and visitors may reach the OAC:
 
-{{< fa taxi >}}  By taxi the venue is about 35-40 minutes ride.
+{{< fa taxi >}} By taxi the venue is about 35-40 minutes ride.
 
-{{< fa bus >}}  Alternatively, delegates can travel from the airport to Chania central bus station by either bus or taxi and from there to Kolymvari by bus/coach service ([https://www.e-ktel.com/en/](https://www.e-ktel.com/en/)). Buses run from the city of Chania to Kolymvari approximately every twenty minutes ([bus schedule](https://www.e-ktel.com/images/announcements/CHANIA_FROM_11-09-2026A.pdf)). The OAC is about 1.5 km from the bus stop in the center of Kolymvari.
+{{< fa bus >}} Alternatively, delegates can travel from the airport to Chania central bus station by either bus or taxi and from there to Kolymvari by bus/coach service (<https://www.e-ktel.com/en/>). Buses run from the city of Chania to Kolymvari approximately every twenty minutes ([bus schedule](https://www.e-ktel.com/images/announcements/CHANIA_FROM_11-09-2026A.pdf)). The OAC is about 1.5 km from the bus stop in the center of Kolymvari.
 
 ```{r}
 #| echo: false
@@ -187,10 +191,21 @@ leaflet() %>%
   addMarkers(lat=35.55257186486049, lng=23.776715130601563, popup="Orthodox Academy of Crete")
 ```
 
+## Sponsorship
 
+The i4 conference is supported by
+
+#### Gold sponsors
+
+- Debug at Google LLC <https://debug.com/>
+
+   ![](https://upload.wikimedia.org/wikipedia/commons/0/09/Debug_Project.png)
+   
+   
+Please see [here](I4_Conference_Sponsorship_EC.pdf) for more details on sponsorship oppoutunities.
 
 ## Contact
 
-For any queries about the conference, please write to the organising committee:  [contact@i4-conference.com](mailto:contact@i4-conference.com).
+For any queries about the conference, please write to the organising committee: [contact\@i4-conference.com](mailto:contact@i4-conference.com).
 
 Please [join our mailing list](https://cryptpad.fr/form/#/2/form/view/EKBM5AA7+h16mlsyO0ScXv2nG1jqfQCXWyz501Sx2sU/embed/) to receive news and updates!
