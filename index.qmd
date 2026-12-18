@@ -40,6 +40,12 @@ accordion:
         
         **Luis Teixeira**, Católica Biomedical Research Centre, Portugal ([https://fm.ucp.pt/pt-pt/pessoa/luis-teixeira](https://fm.ucp.pt/pt-pt/pessoa/luis-teixeira))
       collapsed: false
+    - header: Cell Biology of Interactions
+      body: |
+        **Martin Kaltenpoth**, MPI-CE Jena, Germany ([https://www.mpg.de/14608616/chemical-ecology-kaltenpoth](https://www.mpg.de/14608616/chemical-ecology-kaltenpoth))
+        
+        **Luis Teixeira**, Católica Biomedical Research Centre, Portugal ([https://fm.ucp.pt/pt-pt/pessoa/luis-teixeira](https://fm.ucp.pt/pt-pt/pessoa/luis-teixeira))
+      collapsed: false
     - header: Interactions targeting host sex determination
       body: "*tba*"
       
